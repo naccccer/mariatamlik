@@ -1,133 +1,75 @@
-<!-- save as index.html -->
 <!doctype html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>نام شما — پورتفولیو</title>
-  <meta name="description" content="پورتفولیوی [نام شما] — طراحی گرافیک، هویت بصری، تدوین و ویدیو" />
-  <meta property="og:title" content="نام شما — پورتفولیو" />
-  <meta property="og:description" content="طراح گرافیک و تدوینگر — نمونه‌کارها، خدمات و تماس" />
-  <meta name="theme-color" content="#111827" />
-  <style>
-    :root{
-      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#ff6b6b;
-      --maxw:1100px;
-      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    }
-    *{box-sizing:border-box}
-    body{margin:0;background:linear-gradient(180deg,#071028 0,#0f1724 100%);color:#e6eef6;line-height:1.5}
-    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
-    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .brand{display:flex;align-items:center;gap:12px}
-    .brand img{width:56px;height:56px;border-radius:8px;object-fit:cover}
-    nav a{color:var(--muted);text-decoration:none;margin-left:14px}
-    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:36px;align-items:center}
-    .hero h1{margin:0;font-size:32px}
-    .hero p{color:var(--muted);margin-top:8px}
-    .cta{margin-top:16px;display:flex;gap:12px}
-    .btn{padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
-    .btn-primary{background:var(--accent);color:#081020}
-    .btn-ghost{border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
-    .profile-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:28px}
-    .project{background:var(--card);padding:12px;border-radius:10px;overflow:hidden}
-    .project img{width:100%;height:160px;object-fit:cover;border-radius:6px}
-    .project h4{margin:10px 0 6px 0;font-size:16px}
-    footer{margin-top:40px;color:var(--muted);font-size:14px;padding:18px 0;border-top:1px solid rgba(255,255,255,0.03)}
-    /* responsive */
-    @media (max-width:900px){.hero{grid-template-columns:1fr;}.brand img{width:48px;height:48px}}
-  </style>
-</head>
-<body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <img src="profile.jpg" alt="profile">
-        <div>
-          <strong>نام شما</strong><br>
-          <span style="color:var(--muted);font-size:13px">طراح گرافیک • تدوینگر</span>
-        </div>
-      </div>
-      <nav>
-        <a href="#works">نمونه‌کار</a>
-        <a href="#about">درباره</a>
-        <a href="#contact">تماس</a>
-      </nav>
-    </header>
+<a class="btn btn--primary" href="#contact">Request Invite</a>
+</div>
+<div class="club-media" data-animate data-animate-delay="0.1" role="img" aria-label="Minimal interior with light and shadow"></div>
+</div>
+</div>
+</section>
 
-    <section class="hero" id="home">
-      <div>
-        <h1>سلام — من [نام شما].</h1>
-        <p>طراح هویت بصری و تدوینگر ویدیو. من به برندها کمک می‌کنم تا با طراحی و روایت تصویری، پیام‌شان را قوی‌تر کنند.</p>
-        <div class="cta">
-          <a class="btn btn-primary" href="#contact">درخواست پروژه</a>
-          <a class="btn btn-ghost" href="#works">دیدن نمونه‌کار</a>
-        </div>
 
-        <div class="grid" style="margin-top:22px" id="works">
-          <!-- نمونه‌کارها: عوض کن با تصاویر و لینک پروژه‌ها -->
-          <article class="project">
-            <img src="work1.jpg" alt="project 1">
-            <h4>نام پروژه ۱</h4>
-            <p style="color:var(--muted);font-size:13px">توضیح کوتاه 1-2 خطی درباره پروژه و نقش تو.</p>
-          </article>
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+<div class="container">
+<header class="section-header" data-animate>
+<p class="eyebrow">Start a conversation</p>
+<h2>Contact us</h2>
+</header>
 
-          <article class="project">
-            <img src="work2.jpg" alt="project 2">
-            <h4>نام پروژه ۲</h4>
-            <p style="color:var(--muted);font-size:13px">توضیح کوتاه پروژه.</p>
-          </article>
 
-          <!-- زیاد کن یا کم کن -->
-        </div>
-      </div>
+<form class="contact-form" data-animate data-animate-delay="0.05" method="post" action="https://formspree.io/f/your-id">
+<div class="form-row">
+<label for="name">Name</label>
+<input id="name" name="name" type="text" required placeholder="Jane Doe" />
+</div>
+<div class="form-row">
+<label for="email">Email</label>
+<input id="email" name="email" type="email" required placeholder="you@example.com" />
+</div>
+<div class="form-row">
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="5" required placeholder="Tell us what you’re looking for…"></textarea>
+</div>
+<button class="btn btn--primary" type="submit">Send</button>
+<p class="form-note">No spam ever. We’ll reply within 1–2 business days.</p>
+</form>
+</div>
+</section>
 
-      <aside class="profile-card">
-        <h3>خدمات</h3>
-        <ul style="color:var(--muted);padding-left:18px">
-          <li>هویت بصری و لوگو</li>
-          <li>طراحی موکاپ و پرزنت</li>
-          <li>تدوین ویدیو و موشن</li>
-          <li>مشاوره برندینگ</li>
-        </ul>
-        <hr style="margin:12px 0;border-color:rgba(255,255,255,0.03)">
-        <p style="color:var(--muted);font-size:13px"><strong>رزومه</strong><br>۱۰+ سال تجربه — تهران، مشهد</p>
-        <div style="margin-top:10px">
-          <a class="btn btn-ghost" href="#contact">تماس سریع</a>
-        </div>
-      </aside>
-    </section>
 
-    <section id="about" style="margin-top:34px">
-      <h3>درباره من</h3>
-      <p style="color:var(--muted)">اینجا یک معرفی کامل‌تر بنویس: روند کاری، ابزارها (Photoshop, Premiere, After Effects, Figma)، جوایز یا پروژه‌های شاخص.</p>
-    </section>
+<footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<img src="assets/logo.png" alt="" class="logo small" />
+<p>Maria Tamlik — Private Real Estate & Investment Club</p>
+</div>
+<nav class="footer-nav" aria-label="Footer">
+<a href="#projects">Projects</a>
+<a href="#why">Why Us</a>
+<a href="#club">Club</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="footer-legal">
+<p>© <span id="year"></span> Maria Tamlik. All rights reserved.</p>
+</div>
+</div>
+</div>
+</footer>
 
-    <section id="contact" style="margin-top:30px">
-      <h3>تماس</h3>
-      <p style="color:var(--muted)">برای پروژه‌ها، همکاری یا قیمت‌ها فرم زیر را پر کنید یا به ایمیل <strong>contact@yourdomain.com</strong> پیام بدید.</p>
 
-      <!-- فرم با Formspree (مثال) -->
-      <form action="https://formspree.io/f/yourformid" method="POST" style="max-width:700px">
-        <div style="display:grid;gap:8px">
-          <input name="name" placeholder="نام شما" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
-          <input name="_replyto" type="email" placeholder="ایمیل" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
-          <input name="project" placeholder="نوع پروژه (مثلاً برندینگ، ویدیو، ...)" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
-          <textarea name="message" placeholder="توضیح کوتاه پروژه" rows="5" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
-          <button class="btn btn-primary" type="submit" style="width:160px">ارسال پیام</button>
-        </div>
-      </form>
-    </section>
+<script src="script.js" defer></script>
 
-    <footer>
-      © <span id="year"></span> نام شما — طراحی و تدوین. — <span style="color:var(--muted)">تمامی حقوق محفوظ است.</span>
-    </footer>
-  </div>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+<!-- JSON‑LD brand/site markup -->
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "Organization",
+"name": "Maria Tamlik",
+"url": "https://example.com",
+"logo": "https://example.com/assets/logo.png",
+"sameAs": []
+}
+</script>
 </body>
 </html>
-
